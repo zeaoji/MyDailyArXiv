@@ -1,5 +1,5 @@
 ---
-title: Latest 10 Papers - December 07, 2026
+title: Latest 10 Papers - December 08, 2026
 labels: documentation
 ---
 **Please check the [Github](https://github.com/zeaoji/MyDailyArXiv) page for a better reading experience and more papers.**
@@ -21,48 +21,49 @@ labels: documentation
 ## Knowledge Editing
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[LinkEdit: Linking Edited Facts with Internal Beliefs for Knowledge Editing](https://arxiv.org/abs/2612.09853v1)** | 2026-12-06 |  |
+| **[Knowledge Circuits for Knowledge Manipulation in Large Language Models](https://arxiv.org/abs/2612.09775v1)** | 2026-12-06 | <details><summary>17 pa...</summary><p>17 pages. This work builds on the paper arXiv:2503.16356 and introduces a continual knowledge editing setting, batch-level circuit-guided parameter selection, and constrained fine-tuning</p></details> |
+| **[Weight-Adjusted Gradients Reveal Parameter Importance and Failure Modes in LLMs](https://arxiv.org/abs/2607.10803v3)** | 2026-12-05 |  |
+| **[RSR-Edit: Suppressing Contextual Knowledge Rollback via Stage-Specific Refinement](https://arxiv.org/abs/2612.06917v1)** | 2026-12-04 | <details><summary>Accep...</summary><p>Accepted to the 41th Annual AAAI Conference on Artificial Intelligence (2027) - Main Technical Track</p></details> |
+| **[Calibrated Closed-Form Direct Knowledge Editing in Language Models](https://arxiv.org/abs/2612.06650v1)** | 2026-12-04 |  |
 | **[Where Knowledge Collides: A Mechanistic Study of Intra-Memory Knowledge Conflict in Language Models](https://arxiv.org/abs/2601.09445v3)** | 2026-12-02 | <details><summary>Accep...</summary><p>Accepted to EACL 2027 Main</p></details> |
 | **[TASK Memory: Beyond Text-Only Memory with Activation Steering and Knowledge Editing against Memory Hallucination](https://arxiv.org/abs/2611.34762v2)** | 2026-11-30 |  |
 | **[Multimodal View Training: Learning More Through Different Modalities](https://arxiv.org/abs/2611.30165v1)** | 2026-11-23 |  |
 | **[Towards Reliable, Generalizable, and Specific In-Context Knowledge Editing via Multi-Objective Reinforcement Learning](https://arxiv.org/abs/2608.25100v4)** | 2026-11-09 | <details><summary>Our w...</summary><p>Our work proposes a multi-objective reinforcement learning algorithm that optimizes prompt construction for reliable, generalizable, and specific in-context knowledge-editing</p></details> |
 | **[Understanding AI from the Inside: The State of Mechanistic Interpretability for AI Safety](https://arxiv.org/abs/2611.08438v2)** | 2026-11-09 |  |
-| **[TANSAR: Editable and Attributable Correlation Matrix Memories under Correlated Keys, with Rule-Constrained Multi-Hop Knowledge Editing](https://arxiv.org/abs/2611.12374v1)** | 2026-11-09 |  |
-| **[DynEdit: Dynamic Entropy-Guided Sequential Editing for Large Language Models](https://arxiv.org/abs/2610.34768v2)** | 2026-11-09 | <details><summary>Accep...</summary><p>Accepted by main conference of NeurIPS 2026 (poster)</p></details> |
-| **[Capacity Allocation at the Source: Sparse Target Optimization for LLM Knowledge Editing](https://arxiv.org/abs/2611.12995v1)** | 2026-11-08 | neurips2026 |
-| **[On the Geometric Bottlenecks of Cross-Lingual Knowledge Editing](https://arxiv.org/abs/2611.10646v1)** | 2026-11-07 | <details><summary>Accep...</summary><p>Accepted at NeurIPS 2026</p></details> |
-| **[The Truth Beneath the Tokens: Prompt-Space Recovery of Knowledge Edits in Language Models](https://arxiv.org/abs/2611.10450v1)** | 2026-11-07 |  |
 
 ## Sparse Autoencoder
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[ChronoLens: Measuring Language Change Across Time, Languages, and Linguistic Levels](https://arxiv.org/abs/2608.03507v2)** | 2026-12-03 | EACL 2027 Main |
-| **[Taxonomy-Guided Sparse Autoencoders for Biologically Meaningful Concepts](https://arxiv.org/abs/2612.04671v1)** | 2026-12-02 | <details><summary>12 pa...</summary><p>12 pages, 11 figures. Preprint</p></details> |
-| **[SAE Interprets MoE: Sparse AutoEncoders Reveal That MoE Experts Exhibit Human-Interpretable Fine-Grained Specialization](https://arxiv.org/abs/2611.08089v2)** | 2026-12-02 |  |
-| **[The Grounding Gap: How LLMs Anchor the Meaning of Abstract Concepts Differently from Humans](https://arxiv.org/abs/2605.08837v2)** | 2026-12-01 |  |
-| **[A Time Series is Worth 24 Features: Reading Time Series Shapes with Sparse Autoencoders](https://arxiv.org/abs/2612.01593v1)** | 2026-12-01 |  |
-| **[PhysSAE: Mechanistic Interpretability of PINNs with Sparse Autoencoders](https://arxiv.org/abs/2609.07061v3)** | 2026-12-01 | <details><summary>27 pa...</summary><p>27 pages, 10 figures, 17 tables</p></details> |
-| **[CityPedia: Mask-Grounded Concept Acquisition for Urban Visual Analysis](https://arxiv.org/abs/2612.00548v1)** | 2026-11-30 | <details><summary>30 pa...</summary><p>30 pages including references and appendices, 20 figures, 18 tables. Project page: https://ai4ce.github.io/CityPedia/</p></details> |
-| **[Natural Language Dictionaries: Learning Interpretable Decompositions of LLM Behavior](https://arxiv.org/abs/2612.00242v1)** | 2026-11-30 |  |
-| **[One RING to Unlearn Them All: Concept Erasure from the Consensus of Unlearned Models](https://arxiv.org/abs/2612.00112v1)** | 2026-11-30 | <details><summary>27 pa...</summary><p>27 pages, 15 figures. Project page: https://genwro-ai.github.io/ring Code: https://github.com/genwro-ai/ring</p></details> |
-| **[Interpreting Driving World Models with Spatial Block-Sparse Features](https://arxiv.org/abs/2611.41523v1)** | 2026-11-30 |  |
+| **[The Rate-Distortion-Polysemanticity Tradeoff in SAEs](https://arxiv.org/abs/2605.14694v2)** | 2026-12-07 |  |
+| **[Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases](https://arxiv.org/abs/2612.09835v1)** | 2026-12-06 |  |
+| **[Uncovering Cross-Linguistic Disparities in LLMs using Sparse Autoencoders](https://arxiv.org/abs/2507.18918v2)** | 2026-12-06 |  |
+| **[The Grounding Gap: How LLMs Anchor the Meaning of Abstract Concepts Differently from Humans](https://arxiv.org/abs/2605.08837v3)** | 2026-12-06 |  |
+| **[Rarity is Specificity: A Zipf Scaling Law of Context for Rare Words in Large Language Models](https://arxiv.org/abs/2612.09209v1)** | 2026-12-05 |  |
+| **[TransLatent: A Unified Coordinate Frame for the Shared Geometry of Residual Layer Activations in Language Models](https://arxiv.org/abs/2612.09098v1)** | 2026-12-05 |  |
+| **[Beyond Activation Snapshots: Interpreting Sparse Autoencoder Features through Natural Visual Trajectories](https://arxiv.org/abs/2612.09091v1)** | 2026-12-05 |  |
+| **[PI-SAE: Aligning Sparse Autoencoders with Shape-Part Concepts for 3D Multimodal Foundation Models](https://arxiv.org/abs/2612.08557v1)** | 2026-12-05 |  |
+| **[Sparse Autoencoder Features Causally Influence Active-Site Token Predictions](https://arxiv.org/abs/2612.07896v1)** | 2026-12-04 |  |
+| **[HaarSAE: A Concept Is a Neighbourhood, Not an Atom](https://arxiv.org/abs/2612.07792v1)** | 2026-12-04 | <details><summary>Accep...</summary><p>Accepted to AAAI-27 (Main Technical Track). Including supplementary material. Code: https://github.com/gmum/HaarSAE</p></details> |
 
 ## Agent Memory
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Revoked but Still Authoritative: An Empirical Study of Revocation Enforcement in Agent-Memory Systems](https://arxiv.org/abs/2609.08258v2)** | 2026-12-07 | <details><summary>Camer...</summary><p>Camera-ready version of the NeurIPS 2026 PALM Workshop. Code is available at https://github.com/VulcanLab/Memory-Rebirth-Attack</p></details> |
+| **[PolyMemDB: A Polyglot Database System for AI Memory Management](https://arxiv.org/abs/2608.25577v3)** | 2026-12-06 |  |
+| **[When Not to Exploit: LLM Poker Agents with Hierarchical Opponent Memory and Confidence Gates](https://arxiv.org/abs/2612.08993v1)** | 2026-12-05 | <details><summary>9 pag...</summary><p>9 pages, 3 figures, 4 tables</p></details> |
+| **[EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization](https://arxiv.org/abs/2612.08451v1)** | 2026-12-05 | <details><summary>22 pa...</summary><p>22 pages, 9 figures, 13 tables</p></details> |
+| **[Threshold-able Hybrid Search on Metadata and Text with Applications to Agentic Memory Stores in Security](https://arxiv.org/abs/2612.08363v1)** | 2026-12-04 | <details><summary>7 pag...</summary><p>7 pages, 4 figures, 1 table</p></details> |
+| **[Asynchronous Agentic Poisoning](https://arxiv.org/abs/2612.06851v1)** | 2026-12-04 | <details><summary>Accep...</summary><p>Accepted at NeurIPS 2026</p></details> |
 | **[Big Data Architecture for Large Organizations:Incorporating Generative AI and Agentic AI](https://arxiv.org/abs/2612.05877v1)** | 2026-12-03 |  |
 | **[E2Mem: Learning to Evolve Agentic Memory Efficiently via Reasoning within Semantic Boundaries](https://arxiv.org/abs/2612.05645v1)** | 2026-12-03 |  |
 | **[Mem-$\infty$: Test-time Evolving Memory Embedding Models](https://arxiv.org/abs/2612.05129v1)** | 2026-12-03 |  |
 | **[Agent Memory Scaling Laws for Verified Trainium Kernel Generation](https://arxiv.org/abs/2612.04978v1)** | 2026-12-03 |  |
-| **[LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents](https://arxiv.org/abs/2612.04831v1)** | 2026-12-03 | <details><summary>10 pa...</summary><p>10 pages, 4 figures. Also archived on Zenodo (DOI: 10.5281/zenodo.24623205). Public audit kit (10,957 evaluations): https://github.com/LongmemOS/longmemos-benchmarks</p></details> |
-| **[Live-Evo: Online Evolution of Agentic Memory from Continuous Feedback](https://arxiv.org/abs/2602.02369v2)** | 2026-12-02 | 13 pages |
-| **[Read Boundaries in Agent Memory: Consistency, Completeness, and Repair](https://arxiv.org/abs/2611.19264v2)** | 2026-12-02 | <details><summary>Accep...</summary><p>Accepted by IEEE CCWC 2027</p></details> |
-| **[STEM: Active Abductive Reasoning for Long-Horizon Sparse State Evolution via Spatio-Temporal Episodic Memory](https://arxiv.org/abs/2612.03803v1)** | 2026-12-02 | <details><summary>31 pa...</summary><p>31 pages, including the technical supplement</p></details> |
-| **[HAM-VLN: Harnessing Hierarchical Agentic Memory for Zero-Shot Vision-and-Language Navigation](https://arxiv.org/abs/2607.29600v2)** | 2026-12-02 |  |
-| **[Rewind-HNSW: Memory-Efficient Rewindable HNSW](https://arxiv.org/abs/2612.03064v1)** | 2026-12-02 |  |
 
 ## Parametric Memory
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[VL-SAM-V3: Memory-Guided Visual Priors for Open-World Object Detection](https://arxiv.org/abs/2605.03456v4)** | 2026-12-04 |  |
 | **[FastLVU: Fast Long-Video Understanding via Parametric Memory Retrieval](https://arxiv.org/abs/2612.06169v1)** | 2026-12-03 |  |
 | **[Act with Sight, Verify by Touch: Adapting VLAs to Object Insertion via Tactile Memory Retrieval](https://arxiv.org/abs/2612.05625v1)** | 2026-12-03 |  |
 | **[RoDeL: Role-Decoupled Learning for Context Distillation](https://arxiv.org/abs/2611.37263v1)** | 2026-11-27 |  |
@@ -72,19 +73,18 @@ labels: documentation
 | **[Internalized Experience: How Training Data Shapes Memory Formation in LLMs](https://arxiv.org/abs/2611.28613v1)** | 2026-11-21 |  |
 | **[NavTTT: Adaptive Parametric Memory via Hierarchical Test-Time Training for Vision-and-Language Navigation](https://arxiv.org/abs/2611.27219v1)** | 2026-11-20 | <details><summary>Proje...</summary><p>Project page: https://gamepeopleplay.github.io/NavTTT/</p></details> |
 | **[Some Memories Must Fade: Persistence and Decay of User Memories in Model Parameters](https://arxiv.org/abs/2611.25235v1)** | 2026-11-18 | 30 pages, 8 figures |
-| **[RPMem: Learning Long-Term Recurrent Parametric Memory Across Sessions for LLM Agents](https://arxiv.org/abs/2609.23466v4)** | 2026-11-18 | <details><summary>45 pa...</summary><p>45 pages, 7 figures. Code: https://github.com/Quark-Medical/rpmem/tree/main</p></details> |
 
 ## Long-Term Memory
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[ABot-World-0.5: Reliable Physical Intelligence via Scaling](https://arxiv.org/abs/2612.05986v1)** | 2026-12-03 | <details><summary>Techn...</summary><p>Technical report. Project page at https://amap-cvlab.github.io/ABot-World</p></details> |
-| **[Who Stole My Gravity? Probing Frontier Models Beyond Conventional Play](https://arxiv.org/abs/2612.05882v1)** | 2026-12-03 |  |
-| **[REMAIN: Remembering Past the Context in Streaming Egocentric Video](https://arxiv.org/abs/2612.05562v1)** | 2026-12-03 | 11 pages, 6 figures |
-| **[Mem-$\infty$: Test-time Evolving Memory Embedding Models](https://arxiv.org/abs/2612.05129v1)** | 2026-12-03 |  |
-| **[LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents](https://arxiv.org/abs/2612.04831v1)** | 2026-12-03 | <details><summary>10 pa...</summary><p>10 pages, 4 figures. Also archived on Zenodo (DOI: 10.5281/zenodo.24623205). Public audit kit (10,957 evaluations): https://github.com/LongmemOS/longmemos-benchmarks</p></details> |
-| **[Personal Visual Memory from Explicit and Implicit Evidence](https://arxiv.org/abs/2605.28806v2)** | 2026-12-02 | <details><summary>Accep...</summary><p>Accepted at NeurIPS 2026</p></details> |
-| **[Scholarly Communication Should Employ World Models to Make Implicit Knowledge Explicit](https://arxiv.org/abs/2612.04593v1)** | 2026-12-02 | <details><summary>https...</summary><p>https://openreview.net/forum?id=owdosHzNSz</p></details> |
-| **[LightMem-Ego: Your AI Memory for Everyday Life](https://arxiv.org/abs/2607.11487v2)** | 2026-12-02 | AAAI 2027 Demo |
-| **[DUNE: Keeping Derived Memories Consistent with Changing Facts](https://arxiv.org/abs/2612.03740v1)** | 2026-12-02 |  |
-| **[Schema-Mem: Structured and Evolving Memory for Long-term Conversational Knowledge](https://arxiv.org/abs/2612.03541v1)** | 2026-12-02 |  |
+| **[Different Strokes for Different Folks: Memory Transformation Routing for LLM Agents](https://arxiv.org/abs/2612.10320v1)** | 2026-12-07 |  |
+| **[Schema-Mem: Structured and Evolving Memory for Long-term Conversational Knowledge](https://arxiv.org/abs/2612.03541v2)** | 2026-12-06 |  |
+| **[PolyMemDB: A Polyglot Database System for AI Memory Management](https://arxiv.org/abs/2608.25577v3)** | 2026-12-06 |  |
+| **[Localizing Hallucinations:Weakly Supervised Spatio-Temporal Uncertainty Quantification in LLM Activations](https://arxiv.org/abs/2612.09359v1)** | 2026-12-06 |  |
+| **[A Survey on Long-Term Memory Security in LLM Agents: Attacks, Defenses, and Governance Across the Memory Lifecycle](https://arxiv.org/abs/2604.16548v7)** | 2026-12-05 | <details><summary>22 pa...</summary><p>22 pages, 3 figures, 4 tables. Expanded version of the EMNLP 2026 paper. Adds evidence on persistent representations, skill memory, authorization changes, and recovery. Table 4 compares lifecycle security claims and their evaluation conditions</p></details> |
+| **[Harness4D: Closed-Loop 4D Perception, Physical Verification, and Interaction-Specific Refinement for Agentic Monocular Real2Sim](https://arxiv.org/abs/2612.08678v1)** | 2026-12-05 | <details><summary>11 pa...</summary><p>11 pages, 6 figures, 8 tables. Equal contribution</p></details> |
+| **[Tracking-by-text: Supplementing Appearance-based Object Trackers with Textual Memory](https://arxiv.org/abs/2612.07918v1)** | 2026-12-04 |  |
+| **[KernelClaw: A Multi-Agent Framework for GPU Kernel Optimization with Dual-Memory Mechanisms](https://arxiv.org/abs/2603.10085v3)** | 2026-12-04 |  |
+| **[ABot-World-0.5: Reliable Physical Intelligence via Scaling](https://arxiv.org/abs/2612.05986v2)** | 2026-12-04 | <details><summary>Techn...</summary><p>Technical report. Project page at https://amap-cvlab.github.io/ABot-World</p></details> |
+| **[Weighing the Envelope: Component Weight and Arbitration in Envelope-Layer Defenses for a Single LLM Agent](https://arxiv.org/abs/2611.23844v2)** | 2026-12-04 |  |
 
