@@ -1,5 +1,5 @@
 ---
-title: Latest 10 Papers - December 24, 2026
+title: Latest 10 Papers - December 25, 2026
 labels: documentation
 ---
 **Please check the [Github](https://github.com/zeaoji/MyDailyArXiv) page for a better reading experience and more papers.**
@@ -21,6 +21,7 @@ labels: documentation
 ## Knowledge Editing
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[DOW-KE: Anchor-Free Multi-Layer Knowledge Editing via Direct End-to-End Weight Optimization](https://arxiv.org/abs/2608.16932v2)** | 2026-12-23 | <details><summary>Accep...</summary><p>Accepted at the 41st AAAI Conference on Artificial Intelligence (AAAI-27). This version includes the revised figures, computational cost analysis, and supplementary material. 16 pages, 8 figures, 6 tables</p></details> |
 | **[Weight-Space Programming as Knowledge Editing: An Exploratory Study of Agent Strategies](https://arxiv.org/abs/2612.36214v1)** | 2026-12-22 | <details><summary>8 pag...</summary><p>8 pages main text, 24 pages total</p></details> |
 | **[Edited but Not Used: Training LLMs to Use Edited Knowledge in Multi-Hop Reasoning](https://arxiv.org/abs/2612.20468v2)** | 2026-12-19 |  |
 | **[SAE-Locked LoRA: Edit-Specific Sparse-Feature Gradient Routing for Low-Interference Knowledge Editing](https://arxiv.org/abs/2612.31107v1)** | 2026-12-18 | <details><summary>Accep...</summary><p>Accepted at the 15th International Conference on Learning Representations (ICLR 2027). 52 pages, 9 figures, 35 tables, 6 algorithms, including appendices</p></details> |
@@ -30,11 +31,13 @@ labels: documentation
 | **[Locating and Editing Factual Associations in Graph Transformers](https://arxiv.org/abs/2612.14774v1)** | 2026-12-09 | <details><summary>16 pa...</summary><p>16 pages. Accepted by KDD 2027</p></details> |
 | **[RSR-Edit: Suppressing Contextual Knowledge Rollback via Stage-Specific Refinement](https://arxiv.org/abs/2612.06917v2)** | 2026-12-07 | <details><summary>Accep...</summary><p>Accepted to the 41th Annual AAAI Conference on Artificial Intelligence (2027) - Main Technical Track</p></details> |
 | **[Knowledge Circuits for Knowledge Manipulation in Large Language Models](https://arxiv.org/abs/2612.09775v1)** | 2026-12-06 | <details><summary>17 pa...</summary><p>17 pages. This work builds on the paper arXiv:2503.16356 and introduces a continual knowledge editing setting, batch-level circuit-guided parameter selection, and constrained fine-tuning</p></details> |
-| **[Weight-Adjusted Gradients Reveal Parameter Importance and Failure Modes in LLMs](https://arxiv.org/abs/2607.10803v3)** | 2026-12-05 |  |
 
 ## Sparse Autoencoder
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Finding the Zeitgeist in Time Series Foundation Models](https://arxiv.org/abs/2612.39630v1)** | 2026-12-23 | <details><summary>Accep...</summary><p>Accepted at ICLR 2027</p></details> |
+| **[Recovering identifiable principal eigenvectors: sparsity, regularized autoencoders, and independent principal component analysis (part I: linear perspective)](https://arxiv.org/abs/2612.39595v1)** | 2026-12-23 |  |
+| **[Prof-K: Probabilistic One-Pass Filtering for Efficient Top-k Selection](https://arxiv.org/abs/2608.12573v3)** | 2026-12-23 | <details><summary>Accep...</summary><p>Accepted at ICLR 2027. 35 pages. Code: https://github.com/Teddy298/Prof-K</p></details> |
 | **[Measuring and Improving Sparse Autoencoder Monosemanticity](https://arxiv.org/abs/2612.36745v1)** | 2026-12-22 |  |
 | **[The Multilingual Alignment Paradox: Preference Conflict Hurts Alignment but Prevents Language Collapse](https://arxiv.org/abs/2612.36379v1)** | 2026-12-22 |  |
 | **[SPARK: From foundation-model representations to controllable feedback for creative ideation](https://arxiv.org/abs/2612.36348v1)** | 2026-12-22 | 22 pages, 9 figures |
@@ -42,27 +45,27 @@ labels: documentation
 | **[Reconstruct What Matters: Representation Cleaning for Sparse Autoencoders](https://arxiv.org/abs/2612.35258v1)** | 2026-12-21 | Preprint |
 | **[Mechanistic interpretability of a Gray--Scott emulator with sparse autoencoders](https://arxiv.org/abs/2612.34948v1)** | 2026-12-21 |  |
 | **[CoSAE: Teaching Sparse Autoencoders a Trick for Semantic Consistency](https://arxiv.org/abs/2612.34516v1)** | 2026-12-21 | <details><summary>Proje...</summary><p>Project website: https://eyad-al-shami.github.io/CoSAE</p></details> |
-| **[DECODE: Diagnosing Interpretability Failures in Automated Interpretation Process](https://arxiv.org/abs/2611.17856v2)** | 2026-12-21 |  |
-| **[How Many Labels Does Concept Erasure Need? A Lower Bound for Prior-Free Erasers and the Price of a Dictionary Prior](https://arxiv.org/abs/2612.27328v2)** | 2026-12-20 | <details><summary>v2: a...</summary><p>v2: adds a label-count law for held-out leakage, a lower bound for prior-free erasers (with proof), a second benchmark (CivilComments), bases fitted on matched unlabelled data, and the cost of each edit inside the model. The sparse-autoencoder result is reframed as one instance of a subspace prior. 17 pages, 11 figures. Code: https://github.com/ArsalanKaleem/debiasability-curve</p></details> |
-| **[ESSI: Computationally Efficient Semantic Search for Sparse Autoencoder Concepts](https://arxiv.org/abs/2611.27921v2)** | 2026-12-20 |  |
 
 ## Agent Memory
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[TIMA: Test-Time Internalization for Agentic Memory](https://arxiv.org/abs/2611.35707v2)** | 2026-12-23 |  |
+| **[When Does a Memory Descendant Need Repair? Structural Lineage vs. Stale State in Persistent Agent Memory](https://arxiv.org/abs/2611.35443v2)** | 2026-12-23 |  |
+| **[Some Things Are Best Left Remembered: The Privacy Cost of Forgetting in AI Agents](https://arxiv.org/abs/2612.39085v1)** | 2026-12-23 | <details><summary>8 pag...</summary><p>8 pages main text, 21 pages in total, 5 figures</p></details> |
+| **[When Useful Experience Fails Silently: Applicability Boundaries and Selective Adaptation of Agent Memory in Evolving Environments](https://arxiv.org/abs/2612.38409v1)** | 2026-12-23 |  |
+| **[Do LLMs Learn from Rewards in Context? : Rethinking the role of reward in In-Context RL](https://arxiv.org/abs/2610.11152v6)** | 2026-12-23 | <details><summary>NeurI...</summary><p>NeurIPS 2026 Spotlight (Negative Results Track) I've updated the title! Since the change hasn't been reflected on the conference website yet, I'll keep the previous title for search purposes while the conference is in session</p></details> |
+| **[Measuring How Persistent Memory Changes the Actions and Costs of Language Model Agents That Use Tools](https://arxiv.org/abs/2609.05441v2)** | 2026-12-23 | <details><summary>v2: r...</summary><p>v2: revised version under review at Discover Artificial Intelligence; retitled. Extends the study to 98,590 episodes with temporal and conflict-aware retrieval, an implicit-update tier, failure analysis and a counterfactual replay. Corrects the v1 Opus 4.8 episode count (141, not 6x50). 39 pages, 9 figures. Code and traces: https://github.com/smshweta/merit-bench</p></details> |
+| **[Relaxation times of hidden memory from solvable random walks to language-model agents](https://arxiv.org/abs/2612.09719v3)** | 2026-12-22 |  |
 | **[Making AI Scientists Auditable from Evidence to Claim](https://arxiv.org/abs/2606.18874v5)** | 2026-12-22 | <details><summary>25 pa...</summary><p>25 pages, 10 figures, 7 tables</p></details> |
 | **[Remember the Decision, Not the Description: A Rate-Distortion Framework for Agent Memory](https://arxiv.org/abs/2605.10870v2)** | 2026-12-22 |  |
 | **[Long-Term Memory as a Database Workload: Foundations, Systems, and Research Frontiers](https://arxiv.org/abs/2612.36815v1)** | 2026-12-22 | <details><summary>Accep...</summary><p>Accepted to ICDE 2027</p></details> |
-| **[BeliefGraph: Query-Independent Conflict Detection and Resolution for Long-Term Agent Memory](https://arxiv.org/abs/2612.36217v1)** | 2026-12-22 | <details><summary>17 pa...</summary><p>17 pages, 4 figures, 6 tables</p></details> |
-| **[TAGGRAPH v2: Hierarchical 5W Filtering for Auditable Agent Memory Retrieval](https://arxiv.org/abs/2612.36145v1)** | 2026-12-22 | <details><summary>28 pa...</summary><p>28 pages, including references and appendices. Follow-up to arXiv:2609.38353v2, studying stage-wise memory admission, ranking, and context packing through matched retrieval and QA evaluations</p></details> |
-| **[BranchMem: A Shared Page Pool for Efficient Reads in Branching Databases](https://arxiv.org/abs/2612.35121v1)** | 2026-12-21 |  |
-| **[Mechanistic Attention Guidance for Agent Memory Refinement](https://arxiv.org/abs/2607.17621v2)** | 2026-12-21 |  |
-| **[RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory](https://arxiv.org/abs/2612.34253v1)** | 2026-12-21 | Under review |
-| **[M$^3$Test: Benchmarking Multimodal Agentic Memory for File-Grounded User-Assistant Interactions](https://arxiv.org/abs/2606.07402v2)** | 2026-12-21 |  |
-| **[Super-Mem: A Structure-Preserving Agent Memory Framework for Long-Term Large Language Model Agents](https://arxiv.org/abs/2612.34056v1)** | 2026-12-21 | <details><summary>Accep...</summary><p>Accepted to AAAI 2027</p></details> |
 
 ## Parametric Memory
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Dynamic Skill Lifecycle Management for Agentic Reinforcement Learning](https://arxiv.org/abs/2605.10923v4)** | 2026-12-23 | <details><summary>Imple...</summary><p>Implementation code is available at https://github.com/ejhshen/SLIM</p></details> |
+| **[Mitigating Identity Essentialism in LLM Agents with Longitudinal Life Trajectories](https://arxiv.org/abs/2608.19621v4)** | 2026-12-23 | <details><summary>Accep...</summary><p>Accepted at AAAI 2027 (Oral). 20 pages, 7 figures</p></details> |
+| **[MemT-1.0: Towards Memory-Native Evolution](https://arxiv.org/abs/2610.26825v6)** | 2026-12-23 | <details><summary>66 pa...</summary><p>66 pages, 14 figures, 16 tables</p></details> |
 | **[ReCon: Toward Balanced Learning under Inter-Context and Context-Memory Conflicts](https://arxiv.org/abs/2611.35803v2)** | 2026-12-22 |  |
 | **[Memory Intelligence Agent](https://arxiv.org/abs/2604.04503v5)** | 2026-12-21 |  |
 | **[MemDelta: Learning Long-Term Parametric Memory for LLM Agents through Selective Delta-Rule Updates](https://arxiv.org/abs/2612.32931v1)** | 2026-12-20 | 29 pages, 10 figures |
@@ -70,13 +73,12 @@ labels: documentation
 | **[PRISM-DS: Closing the Task-Profile-to-Skill Loop for Data-Science Agents](https://arxiv.org/abs/2612.27692v1)** | 2026-12-17 | <details><summary>Accep...</summary><p>Accepted to Findings of EACL 2027</p></details> |
 | **[VL-SAM-V3: Memory-Guided Visual Priors for Open-World Object Detection](https://arxiv.org/abs/2605.03456v4)** | 2026-12-04 |  |
 | **[FastLVU: Fast Long-Video Understanding via Parametric Memory Retrieval](https://arxiv.org/abs/2612.06169v1)** | 2026-12-03 |  |
-| **[Act with Sight, Verify by Touch: Adapting VLAs to Object Insertion via Tactile Memory Retrieval](https://arxiv.org/abs/2612.05625v1)** | 2026-12-03 |  |
-| **[RoDeL: Role-Decoupled Learning for Context Distillation](https://arxiv.org/abs/2611.37263v1)** | 2026-11-27 |  |
-| **[MemT-1.0: Towards Memory-Native Evolution](https://arxiv.org/abs/2610.26825v5)** | 2026-11-23 | <details><summary>66 pa...</summary><p>66 pages, 14 figures, 16 tables</p></details> |
 
 ## Long-Term Memory
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[DRAM: Delta-rule Recurrent Associative Memory for Robot Manipulation Policies](https://arxiv.org/abs/2609.32453v3)** | 2026-12-23 |  |
+| **[Measuring How Persistent Memory Changes the Actions and Costs of Language Model Agents That Use Tools](https://arxiv.org/abs/2609.05441v2)** | 2026-12-23 | <details><summary>v2: r...</summary><p>v2: revised version under review at Discover Artificial Intelligence; retitled. Extends the study to 98,590 episodes with temporal and conflict-aware retrieval, an implicit-update tier, failure analysis and a counterfactual replay. Corrects the v1 Opus 4.8 episode count (141, not 6x50). 39 pages, 9 figures. Code and traces: https://github.com/smshweta/merit-bench</p></details> |
 | **[Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents](https://arxiv.org/abs/2612.37536v1)** | 2026-12-22 | <details><summary>Memor...</summary><p>MemoraX-Text-Writer-1.0 (MemoraX W1) Technical Report. 28 pages, 6 figures, 4 tables. Project page: https://www.memoraxai.com/</p></details> |
 | **[Long-Term Memory as a Database Workload: Foundations, Systems, and Research Frontiers](https://arxiv.org/abs/2612.36815v1)** | 2026-12-22 | <details><summary>Accep...</summary><p>Accepted to ICDE 2027</p></details> |
 | **[Learning a Spatial Memory Codec for Video World Models](https://arxiv.org/abs/2612.36761v1)** | 2026-12-22 | <details><summary>Accep...</summary><p>Accepted to ICLR 2027. Project page: https://aslyansky-m.github.io/spatial-memory-codec/</p></details> |
@@ -85,6 +87,4 @@ labels: documentation
 | **[Twists and Turns: A Graph-Based Benchmark and Framework for Long-Term Memory in Exploration Tasks](https://arxiv.org/abs/2611.06414v3)** | 2026-12-21 | 30 pages, 5 figures |
 | **[RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory](https://arxiv.org/abs/2612.34253v1)** | 2026-12-21 | Under review |
 | **[VerMem: Verifier-Guided Command-Level Credit Assignment for Unified Memory Management](https://arxiv.org/abs/2608.03137v2)** | 2026-12-21 |  |
-| **[SOLM: Self-Organizing Lattice Memory for LLM Agents](https://arxiv.org/abs/2612.34169v1)** | 2026-12-21 |  |
-| **[WorldState: Scalable Implicit Memory for Interactive Video World Models](https://arxiv.org/abs/2612.34122v1)** | 2026-12-21 |  |
 
