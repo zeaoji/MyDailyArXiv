@@ -1,5 +1,5 @@
 ---
-title: Latest 10 Papers - January 01, 2027
+title: Latest 10 Papers - January 02, 2027
 labels: documentation
 ---
 **Please check the [Github](https://github.com/zeaoji/MyDailyArXiv) page for a better reading experience and more papers.**
@@ -21,6 +21,7 @@ labels: documentation
 ## Knowledge Editing
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[OneEdit: A Neural-Symbolic Collaboratively Knowledge Editing System](https://arxiv.org/abs/2409.07497v2)** | 2026-12-31 |  |
 | **[AnyEdit: Edit Any Knowledge Encoded in Language Models](https://arxiv.org/abs/2502.05628v4)** | 2026-12-30 | <details><summary>24 pa...</summary><p>24 pages, 9 figures. Corrected seven transcription errors in Table 1 and the indicator in Eq. (3). Updated Figure 3 and clarified its error bands</p></details> |
 | **[Updated Facts Answer the Wrong Questions: Knowledge Editing Across Text and Speech](https://arxiv.org/abs/2612.47343v1)** | 2026-12-29 | 23 pages, 8 figures |
 | **[From Fact Overwriting to Causal Editing: Knowledge Evolution via On-Policy Self-Distillation](https://arxiv.org/abs/2605.28303v2)** | 2026-12-24 |  |
@@ -30,11 +31,13 @@ labels: documentation
 | **[Edited but Not Used: Training LLMs to Use Edited Knowledge in Multi-Hop Reasoning](https://arxiv.org/abs/2612.20468v2)** | 2026-12-19 |  |
 | **[SAE-Locked LoRA: Edit-Specific Sparse-Feature Gradient Routing for Low-Interference Knowledge Editing](https://arxiv.org/abs/2612.31107v1)** | 2026-12-18 | <details><summary>Accep...</summary><p>Accepted at the 15th International Conference on Learning Representations (ICLR 2027). 52 pages, 9 figures, 35 tables, 6 algorithms, including appendices</p></details> |
 | **[LinkEdit: Linking Edited Facts with Internal Beliefs for Knowledge Editing](https://arxiv.org/abs/2612.09853v2)** | 2026-12-18 |  |
-| **[SLEA: Shared Locality-Preserving Editing for All Languages](https://arxiv.org/abs/2612.16371v2)** | 2026-12-15 | <details><summary>Exten...</summary><p>Extended version of a paper accepted at AAAI 2027. Updated key-value baseline experiments and added evaluation on languages excluded from editing</p></details> |
 
 ## Sparse Autoencoder
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Preference Instability in Reward Models: Detection and Mitigation via Sparse Autoencoders](https://arxiv.org/abs/2605.16339v3)** | 2026-12-31 |  |
+| **[SLIDE: Semantic Layout Information Decodability and Evolution in Vision-Language Models for Document Understanding](https://arxiv.org/abs/2612.51009v1)** | 2026-12-31 |  |
+| **[Do Vision-Language Models Get the Picture? A Sparse AutoEncoder Study of Time Series Understanding](https://arxiv.org/abs/2612.01593v2)** | 2026-12-30 |  |
 | **[PrivSpec: Interpretable Privacy Auditing of Text Obfuscation via Sparse Autoencoders](https://arxiv.org/abs/2612.48374v1)** | 2026-12-30 | <details><summary>22 pa...</summary><p>22 pages (13-page main paper, 9-page appendix), 9 figures, 17 tables</p></details> |
 | **[Sparse-to-Sparse Feature Learning for Cross-Layer Analysis and Steering](https://arxiv.org/abs/2611.33640v2)** | 2026-12-30 | <details><summary>EACL ...</summary><p>EACL 2027. Updated the steering results and clarified the matched-KL evaluation protocol</p></details> |
 | **[PEAK: Precise and Persistent Concept Erasure via k-Sparse Autoencoders](https://arxiv.org/abs/2608.10985v3)** | 2026-12-30 | <details><summary>Accep...</summary><p>Accepted to AAAI 2027. Code: https://github.com/manmanTAT/PEAK</p></details> |
@@ -42,23 +45,20 @@ labels: documentation
 | **[GC-CLIP: Deriving the Contrastive Score from a Learned Gaussian Coupling for Medical Vision-Language Models](https://arxiv.org/abs/2612.47241v1)** | 2026-12-29 | Under Review |
 | **[How Many Labels Does Concept Erasure Need? A Lower Bound for Prior-Free Erasers and the Price of a Dictionary Prior](https://arxiv.org/abs/2612.27328v3)** | 2026-12-29 | <details><summary>v3: c...</summary><p>v3: corrects several v2 statements (listed in the last appendix); adds Gemma-2-2B, profession as a second attribute, a variance-matched control and nonlinear probes on larger pools. The dictionary result is narrowed: it beats the bound for gender but not for profession. 22 pages, 12 figures</p></details> |
 | **[Audio Event Retrieval using Latent Sparse Terms](https://arxiv.org/abs/2612.20996v2)** | 2026-12-28 | <details><summary>12 pa...</summary><p>12 pages, 4 figures, 2 tables, Accepted to the European Conference on Information Retrieval (ECIR)</p></details> |
-| **[Atlas-Alignment: Making Interpretability Transferable Across Language Models](https://arxiv.org/abs/2510.27413v3)** | 2026-12-28 | <details><summary>Publi...</summary><p>Published in Transactions on Machine Learning Research (TMLR), December 2026</p></details> |
-| **[Bits Are Cheap, Dimensions Are Not: Compression Hurts Language Models by Erasing Their Own Signal](https://arxiv.org/abs/2612.43177v1)** | 2026-12-27 |  |
-| **[Representational Simplicity and Circuit Size Dissociate in a Threshold-Dependent Way: A Controlled Test via Adversarial Training](https://arxiv.org/abs/2609.35890v3)** | 2026-12-27 | <details><summary>Accep...</summary><p>Accepted at ICLR 2027. 22 pages, 6 figures, 13 tables. v3: updated acceptance status; no changes to results</p></details> |
 
 ## Agent Memory
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents](https://arxiv.org/abs/2612.51000v1)** | 2026-12-31 | <details><summary>Accep...</summary><p>Accepted by ICLR 2027 main conference</p></details> |
+| **[What Aggregate Accuracy Hides in Multimodal Agent Memory](https://arxiv.org/abs/2612.50504v1)** | 2026-12-31 | <details><summary>20 pa...</summary><p>20 pages, 5 figures, 20 tables</p></details> |
+| **[MemReread: Enhancing Agentic Long-Context Reasoning via Memory-Guided Rereading](https://arxiv.org/abs/2605.10268v3)** | 2026-12-31 |  |
+| **[Decision instability beyond retrieval metrics in consolidated agent memory](https://arxiv.org/abs/2612.49782v1)** | 2026-12-31 | <details><summary>20 pa...</summary><p>20 pages with appendix, ICLR 2027 (accepted)</p></details> |
 | **[MemCtrl: Do users have control over their agent's memory?](https://arxiv.org/abs/2612.16892v2)** | 2026-12-30 |  |
 | **[SparseMem: LLM-Free Sparse Retrieval for Long-Term Conversational Agent Memory](https://arxiv.org/abs/2612.47959v1)** | 2026-12-30 | 12 pages, 2 figures |
 | **[MemResidue: Measuring Risk Propagation in Evolving Agent Memory](https://arxiv.org/abs/2612.47006v2)** | 2026-12-30 | <details><summary>Accep...</summary><p>Accepted at ICLR 2027. 45 pages, 29 figures. Code and benchmark available at https://github.com/BzoH/MemResidue</p></details> |
 | **[SAGE: A Self-Evolving Agentic Graph-Memory Engine for Structure-Aware Associative Memory](https://arxiv.org/abs/2605.12061v3)** | 2026-12-30 |  |
 | **[Tree-based Credit Assignment for Multi-Agent Memory System](https://arxiv.org/abs/2605.04811v2)** | 2026-12-30 |  |
 | **[Placement, Not Variance: Redefining the Axis of Security for Multi-Agent AI Systems](https://arxiv.org/abs/2612.47747v1)** | 2026-12-30 |  |
-| **[Multi-Hop Memory Propagation Attacks in Multi-Agent Systems](https://arxiv.org/abs/2612.47304v1)** | 2026-12-29 |  |
-| **[MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory](https://arxiv.org/abs/2612.46914v1)** | 2026-12-29 | <details><summary>16 pa...</summary><p>16 pages, 6 figures, 6 tables. Accepted at the 42nd Annual Computer Security Applications Conference (ACSAC 2026). Code and data: https://github.com/adi271213/mnembound and https://doi.org/10.5281/zenodo.23617448</p></details> |
-| **[The Cost of Incomplete Schemas: Write-Time Reconciliation in LLM-Agent Memory Systems](https://arxiv.org/abs/2612.46553v1)** | 2026-12-29 | <details><summary>10 pa...</summary><p>10 pages, 1 figure, 6 tables. Code and benchmark files are available in the Vayl repository</p></details> |
-| **[EvoMemBench: Benchmarking Agent Memory from a Self-Evolving Perspective](https://arxiv.org/abs/2605.18421v4)** | 2026-12-29 | <details><summary>Accep...</summary><p>Accepted by NeurIPS 2026</p></details> |
 
 ## Parametric Memory
 | **Title** | **Date** | **Comment** |
@@ -77,14 +77,14 @@ labels: documentation
 ## Long-Term Memory
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Memory Access](https://arxiv.org/abs/2612.51072v1)** | 2026-12-31 | <details><summary>29 pa...</summary><p>29 pages (8 pages main text), 8 figures, 33 tables</p></details> |
+| **[SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents](https://arxiv.org/abs/2612.51000v1)** | 2026-12-31 | <details><summary>Accep...</summary><p>Accepted by ICLR 2027 main conference</p></details> |
+| **[LifeFuse-Mem: Lifecycle-Aware Residual Fusion Against Temporary Instruction Overwriting for Long-Term Memory](https://arxiv.org/abs/2609.12436v2)** | 2026-12-31 |  |
+| **[Mixture of Contexts for Long Video Generation](https://arxiv.org/abs/2508.21058v4)** | 2026-12-31 | <details><summary>Proje...</summary><p>Project page: https://primecai.github.io/moc/</p></details> |
 | **[CineLong: Consistent Long-Horizon Multi-Shot Audio-Visual Generation](https://arxiv.org/abs/2612.48799v1)** | 2026-12-30 | <details><summary>25 pa...</summary><p>25 pages, 7 figures, 15 tables. Project page: https://cinelong.github.io/project. Code: https://github.com/onevfall/CineLong</p></details> |
 | **[MICAR-bench: Multi-scenario Intelligent Cockpit Agent Reasoning Benchmark](https://arxiv.org/abs/2612.48363v1)** | 2026-12-30 |  |
 | **[Recall or Recheck? Evaluating Memory-Augmented Agents in Evolving Mobile Environments](https://arxiv.org/abs/2611.37136v2)** | 2026-12-30 |  |
 | **[S2LMem: Brain-Inspired Short- and Long-Term Memory for Continual Learning over Long Task Sequences](https://arxiv.org/abs/2612.48083v1)** | 2026-12-30 | <details><summary>AAAI ...</summary><p>AAAI 2027. Code is available at https://github.com/yunxiangfu2001/S2LMem</p></details> |
 | **[SparseMem: LLM-Free Sparse Retrieval for Long-Term Conversational Agent Memory](https://arxiv.org/abs/2612.47959v1)** | 2026-12-30 | 12 pages, 2 figures |
 | **[SAGE: A Self-Evolving Agentic Graph-Memory Engine for Structure-Aware Associative Memory](https://arxiv.org/abs/2605.12061v3)** | 2026-12-30 |  |
-| **[EvoMemBench: Benchmarking Agent Memory from a Self-Evolving Perspective](https://arxiv.org/abs/2605.18421v4)** | 2026-12-29 | <details><summary>Accep...</summary><p>Accepted by NeurIPS 2026</p></details> |
-| **[Dual-Source Latent Memory Weaving for Vision-Language-Action Models](https://arxiv.org/abs/2607.07608v3)** | 2026-12-29 |  |
-| **[TandemMem: Sparse-Write, Tandem-Read Memory for Multi-Party Conversations](https://arxiv.org/abs/2612.46241v1)** | 2026-12-29 |  |
-| **[MemGist: Towards Autonomous Hybrid Memory for Large Language Models](https://arxiv.org/abs/2612.45943v1)** | 2026-12-29 |  |
 
